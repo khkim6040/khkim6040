@@ -19,7 +19,7 @@
 - [어른이 가이드](https://adulting.gwanho.com) - 어른이 되는 건 아무도 안 알려줬으니까
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer) - I HATE SEEING THE CURSOR WHEN I SCROLL
 
-## Out of curiosity
+## FOr FuN
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Tree-walking interpreter written in Kotlin
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - Relational database built from scratch in Kotlin, from disk I/O to SQL parser, transactions, and the PostgreSQL wire protocol
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - Layer-by-layer deep dive into what a backend actually runs on
