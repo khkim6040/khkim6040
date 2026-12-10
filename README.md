@@ -19,7 +19,7 @@
 - [어른이 가이드](https://adulting.gwanho.com) - 어른이 되는 건 아무도 안 알려줬으니까
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer) - I HATE SEEING THE CURSOR WHEN I SCROLL
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - macOS notification when an AI agent finishes in an unfocused AeroSpace workspace
-- [Lingo Lens](https://github.com/khkim6040/lingo-lens) - Chrome extension that translates pages into the language you're learning and shows word meanings on hover
+- [Lingo Lens](https://chromewebstore.google.com/detail/lingo-lens/mnehecopfkjmgigoifmmjdkffhaahndf) - Chrome extension that translates pages into the language you're learning and shows word meanings on hover
 
 ## FOr FuN
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Tree-walking interpreter written in Kotlin
