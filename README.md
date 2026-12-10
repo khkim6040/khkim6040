@@ -27,5 +27,5 @@
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - Layer-by-layer deep dive into what a backend actually runs on
 - [Browser Fingerprint Lab](https://fingerprint.gwanho.com) - What a web page learns about you with zero permissions
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - Toggle race conditions in a ticket booking system and watch consistency and throughput trade off
-- [Job Description Driven Development](https://jddd-web.vercel.app) - a.k.a JDDD. Treating backend job postings as specs and rebuilding their systems as runnable local demos
+- [Job Description Driven Development](https://jddd.gwanho.com) - a.k.a JDDD. Treating backend job postings as specs and rebuilding their systems as runnable local demos
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - Archive of security breaches and data leaks at Korean companies
