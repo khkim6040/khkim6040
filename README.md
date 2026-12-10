@@ -18,6 +18,8 @@
 - [한국어 특화 이력서 빌더](https://resume.gwanho.com) - 미리보기와 함께 웹에서 작성하고 PDF로 다운로드
 - [어른이 가이드](https://adulting.gwanho.com) - 어른이 되는 건 아무도 안 알려줬으니까
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer) - I HATE SEEING THE CURSOR WHEN I SCROLL
+- [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - macOS notification when an AI agent finishes in an unfocused AeroSpace workspace
+- [Lingo Lens](https://github.com/khkim6040/lingo-lens) - Chrome extension that translates pages into the language you're learning and shows word meanings on hover
 
 ## FOr FuN
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Tree-walking interpreter written in Kotlin
@@ -25,3 +27,5 @@
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - Layer-by-layer deep dive into what a backend actually runs on
 - [Browser Fingerprint Lab](https://fingerprint.gwanho.com) - What a web page learns about you with zero permissions
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - Toggle race conditions in a ticket booking system and watch consistency and throughput trade off
+- [Job Description Driven Development](https://jddd-web.vercel.app) - Treating backend job postings as specs and rebuilding their systems as runnable local demos
+- [KR Breach Archive](https://kr-breach-archive.gwanho.com) - Archive of security breaches and data leaks at Korean companies
